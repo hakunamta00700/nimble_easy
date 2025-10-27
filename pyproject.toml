@@ -1,0 +1,16 @@
+[project]
+name = "nimble-easy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [ "uv-easy>=0.2.5",]
+
+[project.scripts]
+nimble_easy = "main:main"
+
+[project.urls]
+Homepage = "https://github.com/hakunamta00700/nimble-easy"
+Repository = "https://github.com/hakunamta00700/nimble-easy"
+Issues = "https://github.com/hakunamta00700/nimble-easy/issues"
+Documentation = "https://github.com/hakunamta00700/nimble-easy#readme"
